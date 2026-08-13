@@ -20,7 +20,7 @@ const SERVICES = [
   {
     key: "speakers",
     category: "speakers",
-    video: "/assets/videos/feature-1.mp4",
+    video: "https://res.cloudinary.com/npnyplwu/video/upload/f_auto,q_auto/feature-1.mp4",
     icon: FaVolumeUp,
     stationsLabel: "Active & Passive // Indoor & Outdoor",
     subtitle: "Speaker Packages",
@@ -33,7 +33,7 @@ const SERVICES = [
   {
     key: "pa",
     category: "pa",
-    video: "/assets/videos/feature-2.mp4",
+    video: "https://res.cloudinary.com/npnyplwu/video/upload/f_auto,q_auto/feature-2.mp4",
     icon: FaMicrophoneAlt,
     stationsLabel: "Speakers // Mixers // Microphones",
     subtitle: "PA Systems",
@@ -46,7 +46,7 @@ const SERVICES = [
   {
     key: "av",
     category: "av",
-    video: "/assets/videos/feature-3.mp4",
+    video: "https://res.cloudinary.com/npnyplwu/video/upload/f_auto,q_auto/feature-3.mp4",
     icon: FaDesktop,
     stationsLabel: "TVs // LED Walls // Projectors",
     subtitle: "Audio Visual",
@@ -59,7 +59,7 @@ const SERVICES = [
   {
     key: "dj",
     category: "dj",
-    video: "/assets/videos/feature-4.mp4",
+    video: "https://res.cloudinary.com/npnyplwu/video/upload/f_auto,q_auto/feature-4.mp4",
     icon: FaCompactDisc,
     stationsLabel: "Pioneer // Technics // Controllers",
     subtitle: "DJ Equipment",
@@ -72,7 +72,7 @@ const SERVICES = [
   {
     key: "live",
     category: "live",
-    video: "/assets/videos/feature-5.mp4",
+    video: "https://res.cloudinary.com/npnyplwu/video/upload/f_auto,q_auto/feature-5.mp4",
     icon: FaMusic,
     stationsLabel: "Backline // Staging // Lighting",
     subtitle: "Live Music & Backline",
@@ -85,7 +85,7 @@ const SERVICES = [
   {
     key: "lighting",
     category: "lighting",
-    video: "/assets/videos/feature-6.mp4",
+    video: "https://res.cloudinary.com/npnyplwu/video/upload/f_auto,q_auto/feature-6.mp4",
     icon: FaLightbulb,
     stationsLabel: "Effects // Smoke // Conferences & Parties",
     subtitle: "Lighting and Effects",

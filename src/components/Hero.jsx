@@ -130,7 +130,9 @@ const Hero = () => {
     { dependencies: [loading] }
   );
 
-  const getVideoSrc = (index) => `/assets/videos/hero-${index}.mp4`;
+  const getVideoSrc = (index) => `
+  https://res.cloudinary.com/npnyplwu/video/upload/f_auto,q_auto/hero-${index}.mp4
+  `;
 
   return (
     <div id="hero" className="relative h-dvh w-screen overflow-x-hidden">

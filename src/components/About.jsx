@@ -103,7 +103,7 @@ const About = () => {
       <div className="h-dvh w-screen" id="clip">
         <div className="mask-clip-path about-image">
           <video
-            src="https://www.pexels.com/download/video/16510380/"
+            src="https://res.cloudinary.com/npnyplwu/video/upload/f_auto,q_auto/16510380-hd_1920_1080_60fps.mp4"
             autoPlay
             loop
             muted
